@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "borbon.ariel.navigationcontrol_borbonariel_252116"
+    namespace = "borbon.ariel.practicaCompose1_borbonAriel"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "borbon.ariel.navigationcontrol_borbonariel_252116"
+        applicationId = "borbon.ariel.practicaCompose1_borbonAriel"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -50,6 +50,7 @@ dependencies {
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
     implementation(libs.androidx.navigation.compose)
+    implementation(libs.androidx.compose.material3)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

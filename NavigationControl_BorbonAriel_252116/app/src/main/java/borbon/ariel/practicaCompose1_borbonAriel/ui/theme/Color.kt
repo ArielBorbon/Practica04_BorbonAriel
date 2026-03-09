@@ -1,4 +1,4 @@
-package borbon.ariel.navigationcontrol_borbonariel_252116.ui.theme
+package borbon.ariel.practicaCompose1_borbonAriel.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

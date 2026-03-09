@@ -1,4 +1,4 @@
-package borbon.ariel.navigationcontrol_borbonariel_252116.ui.screens
+package borbon.ariel.practicaCompose1_borbonAriel.ui.screens
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -27,5 +27,5 @@ fun ListScreen(onClick:() -> Unit){
 @Preview (showBackground = true)
 @Composable
 fun ListScreenPreview(){
-    ListScreen()
+  //  ListScreen()
 }

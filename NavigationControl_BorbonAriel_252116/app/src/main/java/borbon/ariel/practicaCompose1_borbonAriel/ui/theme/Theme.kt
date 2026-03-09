@@ -1,6 +1,5 @@
-package borbon.ariel.navigationcontrol_borbonariel_252116.ui.theme
+package borbon.ariel.practicaCompose1_borbonAriel.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

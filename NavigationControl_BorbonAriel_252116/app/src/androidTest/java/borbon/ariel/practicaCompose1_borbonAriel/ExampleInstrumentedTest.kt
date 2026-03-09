@@ -1,4 +1,4 @@
-package borbon.ariel.navigationcontrol_borbonariel_252116
+package borbon.ariel.practicaCompose1_borbonAriel
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

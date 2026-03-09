@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "NavigationControl_BorbonAriel_252116"
+rootProject.name = "PracticaCompose1_BorbonAriel"
 include(":app")
  
