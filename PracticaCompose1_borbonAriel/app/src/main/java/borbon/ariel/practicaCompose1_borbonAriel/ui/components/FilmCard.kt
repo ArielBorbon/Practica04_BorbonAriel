@@ -25,12 +25,12 @@ import borbon.ariel.practicaCompose1_borbonAriel.R
 import borbon.ariel.practicaCompose1_borbonAriel.model.Film
 
 @Composable
-fun FilmCard(film: Film){
+fun FilmCard(film: Film, onFilmClick: (Int) -> Unit) {
     Card(
         modifier = Modifier
             .fillMaxWidth()
             .padding(all = 12.dp)
-            .clickable(){},
+            .clickable { onFilmClick(film.id) },
         elevation = CardDefaults.cardElevation(defaultElevation = 8.dp)
     ) {
         Row(
@@ -60,5 +60,5 @@ fun FilmCard(film: Film){
 @Preview (showBackground = true)
 @Composable
 fun FilmCardPreview(){
-    FilmCard(Film(id = 1, title = "John Wick 1", description = "Exasesino legendario busca brutal venganza contra criminales rusos que mataron a su perro, último recuerdo de su esposa.", imageRes = R.drawable.johnwick1))
+    FilmCard(Film(id = 1, title = "John Wick 1", description = "Exasesino legendario busca brutal venganza contra criminales rusos que mataron a su perro, último recuerdo de su esposa.", imageRes = R.drawable.johnwick1), {})
 }

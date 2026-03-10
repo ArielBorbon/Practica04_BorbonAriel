@@ -17,7 +17,7 @@ import borbon.ariel.practicaCompose1_borbonAriel.model.sampleFilms
 import borbon.ariel.practicaCompose1_borbonAriel.ui.components.FilmCard
 
 @Composable
-fun FilmsScreen() {
+fun FilmsScreen(onFilmClick: (Int) -> Unit){
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -31,7 +31,7 @@ fun FilmsScreen() {
         )
         LazyColumn() {
             items(items = sampleFilms) { film ->
-                FilmCard(film)
+                FilmCard(film = film, onFilmClick = onFilmClick)
             }
         }
     }
@@ -40,5 +40,5 @@ fun FilmsScreen() {
 @Preview(showBackground = true)
 @Composable
 fun FilmsScreenPreview(){
-    FilmsScreen()
+    FilmsScreen({})
 }
